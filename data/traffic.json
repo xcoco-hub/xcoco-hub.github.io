@@ -1,9 +1,9 @@
 {
  "countries": [
   {
-   "count": 710,
+   "count": 720,
    "country": "US",
-   "uniques": 310
+   "uniques": 320
   },
   {
    "count": 570,
@@ -11,9 +11,9 @@
    "uniques": 330
   },
   {
-   "count": 10,
+   "count": 20,
    "country": "CA",
-   "uniques": 10
+   "uniques": 20
   },
   {
    "count": 10,
@@ -29,9 +29,9 @@
    "uniques": 510
   },
   {
-   "count": 150,
+   "count": 170,
    "device": "desktop",
-   "uniques": 120
+   "uniques": 140
   },
   {
    "count": 20,
@@ -139,6 +139,12 @@
     "uniques": 10
    }
   },
+  "www.xcoco.cc": {
+   "2026-12-05": {
+    "count": 10,
+    "uniques": 10
+   }
+  },
   "xcoco.cc": {
    "2026-11-27": {
     "count": 10,
@@ -179,6 +185,10 @@
    "2026-12-03": {
     "count": 10,
     "uniques": 10
+   },
+   "2026-12-05": {
+    "count": 10,
+    "uniques": 10
    }
   }
  },
@@ -209,27 +219,32 @@
    "uniques": 10
   },
   {
+   "count": 20,
+   "host": "zf.xcoco.cc",
+   "uniques": 20
+  },
+  {
    "count": 10,
    "host": "xxx.xcoco.cc",
    "uniques": 10
   },
   {
    "count": 10,
-   "host": "zf.xcoco.cc",
+   "host": "a2a.xcoco.cc",
    "uniques": 10
   },
   {
    "count": 10,
-   "host": "a2a.xcoco.cc",
+   "host": "www.xcoco.cc",
    "uniques": 10
   }
  ],
  "last_day": "2026-12-05",
  "paths": [
   {
-   "count": 700,
+   "count": 720,
    "path": "/",
-   "uniques": 470
+   "uniques": 490
   },
   {
    "count": 60,
@@ -379,9 +394,9 @@
  ],
  "referrers": [
   {
-   "count": 460,
+   "count": 480,
    "referrer": "(直接访问)",
-   "uniques": 460
+   "uniques": 480
   },
   {
    "count": 370,
@@ -420,9 +435,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 650,
- "total_views": 1300,
- "updated": "2026-12-05T08:59:13Z",
+ "total_uniques_sum_daily": 670,
+ "total_views": 1320,
+ "updated": "2026-12-06T08:49:49Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -461,8 +476,8 @@
    "uniques": 170
   },
   "2026-12-05": {
-   "count": 150,
-   "uniques": 80
+   "count": 170,
+   "uniques": 100
   }
  }
 }
