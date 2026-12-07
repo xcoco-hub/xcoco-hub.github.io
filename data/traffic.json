@@ -1,14 +1,14 @@
 {
  "countries": [
   {
-   "count": 720,
+   "count": 760,
    "country": "US",
-   "uniques": 320
+   "uniques": 350
   },
   {
-   "count": 570,
+   "count": 610,
    "country": "CN",
-   "uniques": 330
+   "uniques": 370
   },
   {
    "count": 20,
@@ -21,17 +21,17 @@
    "uniques": 0
   }
  ],
- "days_tracked": 10,
+ "days_tracked": 12,
  "devices": [
   {
-   "count": 1130,
+   "count": 1190,
    "device": "mobile",
-   "uniques": 510
+   "uniques": 560
   },
   {
-   "count": 170,
+   "count": 190,
    "device": "desktop",
-   "uniques": 140
+   "uniques": 160
   },
   {
    "count": 20,
@@ -95,6 +95,16 @@
    "2026-12-04": {
     "count": 10,
     "uniques": 0
+   },
+   "2026-12-07": {
+    "count": 20,
+    "uniques": 10
+   }
+  },
+  "fast.xcoco.cc": {
+   "2026-12-06": {
+    "count": 20,
+    "uniques": 20
    }
   },
   "km.xcoco.cc": {
@@ -137,6 +147,10 @@
    "2026-12-05": {
     "count": 60,
     "uniques": 10
+   },
+   "2026-12-07": {
+    "count": 20,
+    "uniques": 20
    }
   },
   "www.xcoco.cc": {
@@ -173,6 +187,14 @@
    "2026-12-05": {
     "count": 50,
     "uniques": 40
+   },
+   "2026-12-06": {
+    "count": 10,
+    "uniques": 10
+   },
+   "2026-12-07": {
+    "count": 10,
+    "uniques": 10
    }
   },
   "xxx.xcoco.cc": {
@@ -194,14 +216,14 @@
  },
  "hosts": [
   {
-   "count": 520,
+   "count": 540,
    "host": "xcoco.cc",
-   "uniques": 270
+   "uniques": 290
   },
   {
-   "count": 400,
+   "count": 420,
    "host": "km.xcoco.cc",
-   "uniques": 230
+   "uniques": 250
   },
   {
    "count": 170,
@@ -214,9 +236,14 @@
    "uniques": 60
   },
   {
-   "count": 30,
+   "count": 50,
    "host": "aut.xcoco.cc",
-   "uniques": 10
+   "uniques": 20
+  },
+  {
+   "count": 20,
+   "host": "fast.xcoco.cc",
+   "uniques": 20
   },
   {
    "count": 20,
@@ -239,12 +266,12 @@
    "uniques": 10
   }
  ],
- "last_day": "2026-12-05",
+ "last_day": "2026-12-07",
  "paths": [
   {
-   "count": 720,
+   "count": 770,
    "path": "/",
-   "uniques": 490
+   "uniques": 540
   },
   {
    "count": 60,
@@ -257,14 +284,14 @@
    "uniques": 0
   },
   {
-   "count": 40,
-   "path": "/rich100x",
+   "count": 50,
+   "path": "/admin/",
    "uniques": 30
   },
   {
    "count": 40,
-   "path": "/admin/",
-   "uniques": 20
+   "path": "/rich100x",
+   "uniques": 30
   },
   {
    "count": 30,
@@ -283,7 +310,12 @@
   },
   {
    "count": 20,
-   "path": "/websites",
+   "path": "/admin/settings",
+   "uniques": 20
+  },
+  {
+   "count": 20,
+   "path": "/admin/aut_pages_login.html",
    "uniques": 0
   },
   {
@@ -293,12 +325,17 @@
   },
   {
    "count": 20,
-   "path": "/system-settings/site/system-info",
+   "path": "/websites",
    "uniques": 0
   },
   {
    "count": 20,
    "path": "/system-settings/billing/model-pricing",
+   "uniques": 0
+  },
+  {
+   "count": 20,
+   "path": "/system-settings/site/system-info",
    "uniques": 0
   },
   {
@@ -358,12 +395,12 @@
   },
   {
    "count": 10,
-   "path": "/websites/6/config/basic",
+   "path": "/categories/chatgpt",
    "uniques": 0
   },
   {
    "count": 10,
-   "path": "/websites/7/config/basic",
+   "path": "/websites/6/config/basic",
    "uniques": 0
   },
   {
@@ -373,35 +410,25 @@
   },
   {
    "count": 10,
+   "path": "/websites/7/config/basic",
+   "uniques": 0
+  },
+  {
+   "count": 10,
    "path": "/shop/",
-   "uniques": 0
-  },
-  {
-   "count": 10,
-   "path": "/admin/login",
-   "uniques": 0
-  },
-  {
-   "count": 10,
-   "path": "/admin/settings",
-   "uniques": 10
-  },
-  {
-   "count": 10,
-   "path": "/websites/16/config/basic",
    "uniques": 0
   }
  ],
  "referrers": [
   {
-   "count": 480,
+   "count": 520,
    "referrer": "(直接访问)",
-   "uniques": 480
+   "uniques": 520
   },
   {
-   "count": 370,
+   "count": 400,
    "referrer": "xcoco.cc",
-   "uniques": 120
+   "uniques": 150
   },
   {
    "count": 170,
@@ -424,7 +451,7 @@
    "uniques": 60
   },
   {
-   "count": 20,
+   "count": 30,
    "referrer": "aut.xcoco.cc",
    "uniques": 0
   },
@@ -435,9 +462,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 670,
- "total_views": 1320,
- "updated": "2026-12-06T08:49:49Z",
+ "total_uniques_sum_daily": 740,
+ "total_views": 1400,
+ "updated": "2026-12-07T09:46:39Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -478,6 +505,14 @@
   "2026-12-05": {
    "count": 170,
    "uniques": 100
+  },
+  "2026-12-06": {
+   "count": 30,
+   "uniques": 30
+  },
+  "2026-12-07": {
+   "count": 50,
+   "uniques": 40
   }
  }
 }
