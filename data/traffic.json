@@ -1,9 +1,9 @@
 {
  "countries": [
   {
-   "count": 820,
+   "count": 830,
    "country": "US",
-   "uniques": 400
+   "uniques": 410
   },
   {
    "count": 670,
@@ -11,9 +11,9 @@
    "uniques": 420
   },
   {
-   "count": 20,
+   "count": 40,
    "country": "CA",
-   "uniques": 20
+   "uniques": 40
   },
   {
    "count": 10,
@@ -21,17 +21,17 @@
    "uniques": 0
   }
  ],
- "days_tracked": 17,
+ "days_tracked": 18,
  "devices": [
   {
-   "count": 1270,
+   "count": 1280,
    "device": "mobile",
-   "uniques": 620
+   "uniques": 630
   },
   {
-   "count": 230,
+   "count": 250,
    "device": "desktop",
-   "uniques": 200
+   "uniques": 220
   },
   {
    "count": 20,
@@ -211,6 +211,14 @@
    "2026-12-09": {
     "count": 10,
     "uniques": 10
+   },
+   "2026-12-13": {
+    "count": 10,
+    "uniques": 10
+   },
+   "2026-12-14": {
+    "count": 10,
+    "uniques": 10
    }
   },
   "xxx.xcoco.cc": {
@@ -253,14 +261,18 @@
    "2026-12-13": {
     "count": 10,
     "uniques": 10
+   },
+   "2026-12-14": {
+    "count": 10,
+    "uniques": 10
    }
   }
  },
  "hosts": [
   {
-   "count": 560,
+   "count": 580,
    "host": "xcoco.cc",
-   "uniques": 310
+   "uniques": 330
   },
   {
    "count": 460,
@@ -278,9 +290,9 @@
    "uniques": 60
   },
   {
-   "count": 60,
+   "count": 70,
    "host": "zf.xcoco.cc",
-   "uniques": 60
+   "uniques": 70
   },
   {
    "count": 50,
@@ -313,12 +325,12 @@
    "uniques": 10
   }
  ],
- "last_day": "2026-12-13",
+ "last_day": "2026-12-14",
  "paths": [
   {
-   "count": 840,
+   "count": 870,
    "path": "/",
-   "uniques": 610
+   "uniques": 640
   },
   {
    "count": 60,
@@ -468,9 +480,9 @@
  ],
  "referrers": [
   {
-   "count": 610,
+   "count": 640,
    "referrer": "(直接访问)",
-   "uniques": 610
+   "uniques": 640
   },
   {
    "count": 410,
@@ -514,9 +526,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 840,
- "total_views": 1520,
- "updated": "2026-12-13T14:24:38Z",
+ "total_uniques_sum_daily": 870,
+ "total_views": 1550,
+ "updated": "2026-12-14T15:35:24Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -583,8 +595,12 @@
    "uniques": 30
   },
   "2026-12-13": {
-   "count": 10,
-   "uniques": 10
+   "count": 20,
+   "uniques": 20
+  },
+  "2026-12-14": {
+   "count": 20,
+   "uniques": 20
   }
  }
 }
