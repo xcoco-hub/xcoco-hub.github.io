@@ -1,9 +1,9 @@
 {
  "countries": [
   {
-   "count": 830,
+   "count": 840,
    "country": "US",
-   "uniques": 410
+   "uniques": 420
   },
   {
    "count": 670,
@@ -21,7 +21,7 @@
    "uniques": 0
   }
  ],
- "days_tracked": 18,
+ "days_tracked": 19,
  "devices": [
   {
    "count": 1280,
@@ -29,9 +29,9 @@
    "uniques": 630
   },
   {
-   "count": 250,
+   "count": 260,
    "device": "desktop",
-   "uniques": 220
+   "uniques": 230
   },
   {
    "count": 20,
@@ -65,6 +65,10 @@
   },
   "a2a.xcoco.cc": {
    "2026-11-29": {
+    "count": 10,
+    "uniques": 10
+   },
+   "2026-12-15": {
     "count": 10,
     "uniques": 10
    }
@@ -270,67 +274,37 @@
  },
  "hosts": [
   {
-   "count": 580,
-   "host": "xcoco.cc",
-   "uniques": 330
-  },
-  {
-   "count": 460,
+   "count": 800,
    "host": "km.xcoco.cc",
-   "uniques": 280
+   "uniques": 500
   },
   {
-   "count": 170,
+   "count": 500,
+   "host": "xcoco.cc",
+   "uniques": 200
+  },
+  {
+   "count": 300,
    "host": "ai.xcoco.cc",
-   "uniques": 50
+   "uniques": 100
   },
   {
-   "count": 150,
+   "count": 200,
    "host": "1p.xcoco.cc",
-   "uniques": 60
+   "uniques": 200
   },
   {
-   "count": 70,
-   "host": "zf.xcoco.cc",
-   "uniques": 70
-  },
-  {
-   "count": 50,
-   "host": "aut.xcoco.cc",
-   "uniques": 20
-  },
-  {
-   "count": 20,
+   "count": 100,
    "host": "fast.xcoco.cc",
-   "uniques": 20
-  },
-  {
-   "count": 20,
-   "host": "xy.xcoco.cc",
-   "uniques": 10
-  },
-  {
-   "count": 10,
-   "host": "xxx.xcoco.cc",
-   "uniques": 10
-  },
-  {
-   "count": 10,
-   "host": "a2a.xcoco.cc",
-   "uniques": 10
-  },
-  {
-   "count": 10,
-   "host": "www.xcoco.cc",
-   "uniques": 10
+   "uniques": 100
   }
  ],
- "last_day": "2026-12-14",
+ "last_day": "2026-12-15",
  "paths": [
   {
-   "count": 870,
+   "count": 880,
    "path": "/",
-   "uniques": 640
+   "uniques": 650
   },
   {
    "count": 60,
@@ -480,9 +454,9 @@
  ],
  "referrers": [
   {
-   "count": 640,
+   "count": 650,
    "referrer": "(直接访问)",
-   "uniques": 640
+   "uniques": 650
   },
   {
    "count": 410,
@@ -526,9 +500,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 870,
- "total_views": 1550,
- "updated": "2026-12-14T15:35:24Z",
+ "total_uniques_sum_daily": 880,
+ "total_views": 1560,
+ "updated": "2026-12-15T20:17:35Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -601,6 +575,10 @@
   "2026-12-14": {
    "count": 20,
    "uniques": 20
+  },
+  "2026-12-15": {
+   "count": 10,
+   "uniques": 10
   }
  }
 }
