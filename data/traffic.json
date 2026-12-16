@@ -1,9 +1,9 @@
 {
  "countries": [
   {
-   "count": 840,
+   "count": 860,
    "country": "US",
-   "uniques": 420
+   "uniques": 440
   },
   {
    "count": 670,
@@ -21,12 +21,12 @@
    "uniques": 0
   }
  ],
- "days_tracked": 19,
+ "days_tracked": 20,
  "devices": [
   {
-   "count": 1280,
+   "count": 1300,
    "device": "mobile",
-   "uniques": 630
+   "uniques": 650
   },
   {
    "count": 260,
@@ -165,6 +165,12 @@
     "uniques": 20
    }
   },
+  "rab.xcoco.cc": {
+   "2026-12-16": {
+    "count": 10,
+    "uniques": 10
+   }
+  },
   "www.xcoco.cc": {
    "2026-12-05": {
     "count": 10,
@@ -269,42 +275,81 @@
    "2026-12-14": {
     "count": 10,
     "uniques": 10
+   },
+   "2026-12-16": {
+    "count": 10,
+    "uniques": 10
    }
   }
  },
  "hosts": [
   {
-   "count": 800,
-   "host": "km.xcoco.cc",
-   "uniques": 500
-  },
-  {
-   "count": 500,
+   "count": 580,
    "host": "xcoco.cc",
-   "uniques": 200
+   "uniques": 330
   },
   {
-   "count": 300,
+   "count": 460,
+   "host": "km.xcoco.cc",
+   "uniques": 280
+  },
+  {
+   "count": 170,
    "host": "ai.xcoco.cc",
-   "uniques": 100
+   "uniques": 50
   },
   {
-   "count": 200,
+   "count": 150,
    "host": "1p.xcoco.cc",
-   "uniques": 200
+   "uniques": 60
   },
   {
-   "count": 100,
+   "count": 80,
+   "host": "zf.xcoco.cc",
+   "uniques": 80
+  },
+  {
+   "count": 50,
+   "host": "aut.xcoco.cc",
+   "uniques": 20
+  },
+  {
+   "count": 20,
    "host": "fast.xcoco.cc",
-   "uniques": 100
+   "uniques": 20
+  },
+  {
+   "count": 20,
+   "host": "a2a.xcoco.cc",
+   "uniques": 20
+  },
+  {
+   "count": 20,
+   "host": "xy.xcoco.cc",
+   "uniques": 10
+  },
+  {
+   "count": 10,
+   "host": "xxx.xcoco.cc",
+   "uniques": 10
+  },
+  {
+   "count": 10,
+   "host": "rab.xcoco.cc",
+   "uniques": 10
+  },
+  {
+   "count": 10,
+   "host": "www.xcoco.cc",
+   "uniques": 10
   }
  ],
- "last_day": "2026-12-15",
+ "last_day": "2026-12-16",
  "paths": [
   {
-   "count": 880,
+   "count": 890,
    "path": "/",
-   "uniques": 650
+   "uniques": 660
   },
   {
    "count": 60,
@@ -333,6 +378,11 @@
   },
   {
    "count": 30,
+   "path": "/login",
+   "uniques": 20
+  },
+  {
+   "count": 30,
    "path": "/channels",
    "uniques": 0
   },
@@ -343,8 +393,8 @@
   },
   {
    "count": 20,
-   "path": "/admin/settings",
-   "uniques": 20
+   "path": "/admin/aut_pages_login.html",
+   "uniques": 0
   },
   {
    "count": 20,
@@ -368,13 +418,8 @@
   },
   {
    "count": 20,
-   "path": "/admin/aut_pages_login.html",
-   "uniques": 0
-  },
-  {
-   "count": 20,
-   "path": "/login",
-   "uniques": 10
+   "path": "/admin/settings",
+   "uniques": 20
   },
   {
    "count": 10,
@@ -423,7 +468,7 @@
   },
   {
    "count": 10,
-   "path": "/websites/11/config/log",
+   "path": "/websites/16/config/basic",
    "uniques": 0
   },
   {
@@ -433,17 +478,17 @@
   },
   {
    "count": 10,
-   "path": "/websites/7/config/basic",
-   "uniques": 0
-  },
-  {
-   "count": 10,
    "path": "/auth/login",
    "uniques": 10
   },
   {
    "count": 10,
-   "path": "/products/e6dfdd1381a85599-89",
+   "path": "/websites/7/config/basic",
+   "uniques": 0
+  },
+  {
+   "count": 10,
+   "path": "/websites/11/config/log",
    "uniques": 0
   },
   {
@@ -454,9 +499,9 @@
  ],
  "referrers": [
   {
-   "count": 650,
+   "count": 660,
    "referrer": "(直接访问)",
-   "uniques": 650
+   "uniques": 660
   },
   {
    "count": 410,
@@ -479,9 +524,9 @@
    "uniques": 0
   },
   {
-   "count": 60,
+   "count": 70,
    "referrer": "weixin110.qq.com",
-   "uniques": 60
+   "uniques": 70
   },
   {
    "count": 30,
@@ -500,9 +545,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 880,
- "total_views": 1560,
- "updated": "2026-12-15T20:17:35Z",
+ "total_uniques_sum_daily": 900,
+ "total_views": 1580,
+ "updated": "2026-12-16T12:20:20Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -579,6 +624,10 @@
   "2026-12-15": {
    "count": 10,
    "uniques": 10
+  },
+  "2026-12-16": {
+   "count": 20,
+   "uniques": 20
   }
  }
 }
