@@ -6,9 +6,9 @@
    "uniques": 440
   },
   {
-   "count": 670,
+   "count": 680,
    "country": "CN",
-   "uniques": 420
+   "uniques": 430
   },
   {
    "count": 40,
@@ -21,12 +21,12 @@
    "uniques": 0
   }
  ],
- "days_tracked": 20,
+ "days_tracked": 21,
  "devices": [
   {
-   "count": 1300,
+   "count": 1310,
    "device": "mobile",
-   "uniques": 650
+   "uniques": 660
   },
   {
    "count": 260,
@@ -167,6 +167,10 @@
   },
   "rab.xcoco.cc": {
    "2026-12-16": {
+    "count": 10,
+    "uniques": 10
+   },
+   "2026-12-17": {
     "count": 10,
     "uniques": 10
    }
@@ -320,6 +324,11 @@
   },
   {
    "count": 20,
+   "host": "rab.xcoco.cc",
+   "uniques": 20
+  },
+  {
+   "count": 20,
    "host": "a2a.xcoco.cc",
    "uniques": 20
   },
@@ -335,16 +344,11 @@
   },
   {
    "count": 10,
-   "host": "rab.xcoco.cc",
-   "uniques": 10
-  },
-  {
-   "count": 10,
    "host": "www.xcoco.cc",
    "uniques": 10
   }
  ],
- "last_day": "2026-12-16",
+ "last_day": "2026-12-17",
  "paths": [
   {
    "count": 890,
@@ -368,6 +372,11 @@
   },
   {
    "count": 40,
+   "path": "/login",
+   "uniques": 30
+  },
+  {
+   "count": 40,
    "path": "/rich100x",
    "uniques": 30
   },
@@ -375,11 +384,6 @@
    "count": 30,
    "path": "/sign-up",
    "uniques": 0
-  },
-  {
-   "count": 30,
-   "path": "/login",
-   "uniques": 20
   },
   {
    "count": 30,
@@ -499,9 +503,9 @@
  ],
  "referrers": [
   {
-   "count": 660,
+   "count": 670,
    "referrer": "(直接访问)",
-   "uniques": 660
+   "uniques": 670
   },
   {
    "count": 410,
@@ -545,9 +549,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 900,
- "total_views": 1580,
- "updated": "2026-12-16T12:20:20Z",
+ "total_uniques_sum_daily": 910,
+ "total_views": 1590,
+ "updated": "2026-12-17T07:13:19Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -628,6 +632,10 @@
   "2026-12-16": {
    "count": 20,
    "uniques": 20
+  },
+  "2026-12-17": {
+   "count": 10,
+   "uniques": 10
   }
  }
 }
