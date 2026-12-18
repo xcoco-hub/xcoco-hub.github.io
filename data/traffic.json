@@ -1,12 +1,12 @@
 {
  "countries": [
   {
-   "count": 860,
+   "count": 870,
    "country": "US",
    "uniques": 440
   },
   {
-   "count": 680,
+   "count": 700,
    "country": "CN",
    "uniques": 430
   },
@@ -24,7 +24,7 @@
  "days_tracked": 21,
  "devices": [
   {
-   "count": 1310,
+   "count": 1340,
    "device": "mobile",
    "uniques": 660
   },
@@ -103,6 +103,10 @@
    "2026-12-07": {
     "count": 20,
     "uniques": 10
+   },
+   "2026-12-17": {
+    "count": 30,
+    "uniques": 0
    }
   },
   "fast.xcoco.cc": {
@@ -309,13 +313,13 @@
   },
   {
    "count": 80,
-   "host": "zf.xcoco.cc",
-   "uniques": 80
-  },
-  {
-   "count": 50,
    "host": "aut.xcoco.cc",
    "uniques": 20
+  },
+  {
+   "count": 80,
+   "host": "zf.xcoco.cc",
+   "uniques": 80
   },
   {
    "count": 20,
@@ -356,9 +360,9 @@
    "uniques": 660
   },
   {
-   "count": 60,
-   "path": "/rich100x/",
-   "uniques": 60
+   "count": 70,
+   "path": "/admin/",
+   "uniques": 30
   },
   {
    "count": 60,
@@ -366,18 +370,18 @@
    "uniques": 10
   },
   {
-   "count": 50,
-   "path": "/admin/",
+   "count": 60,
+   "path": "/rich100x/",
+   "uniques": 60
+  },
+  {
+   "count": 40,
+   "path": "/rich100x",
    "uniques": 30
   },
   {
    "count": 40,
    "path": "/login",
-   "uniques": 30
-  },
-  {
-   "count": 40,
-   "path": "/rich100x",
    "uniques": 30
   },
   {
@@ -397,12 +401,22 @@
   },
   {
    "count": 20,
+   "path": "/admin/settings",
+   "uniques": 20
+  },
+  {
+   "count": 20,
+   "path": "/websites",
+   "uniques": 0
+  },
+  {
+   "count": 20,
    "path": "/admin/aut_pages_login.html",
    "uniques": 0
   },
   {
    "count": 20,
-   "path": "/websites",
+   "path": "/go/kf",
    "uniques": 0
   },
   {
@@ -414,16 +428,6 @@
    "count": 20,
    "path": "/system-settings/billing/model-pricing",
    "uniques": 0
-  },
-  {
-   "count": 20,
-   "path": "/go/kf",
-   "uniques": 0
-  },
-  {
-   "count": 20,
-   "path": "/admin/settings",
-   "uniques": 20
   },
   {
    "count": 10,
@@ -447,11 +451,6 @@
   },
   {
    "count": 10,
-   "path": "/admin/products",
-   "uniques": 10
-  },
-  {
-   "count": 10,
    "path": "/about/",
    "uniques": 0
   },
@@ -472,7 +471,12 @@
   },
   {
    "count": 10,
-   "path": "/websites/16/config/basic",
+   "path": "/checkout",
+   "uniques": 0
+  },
+  {
+   "count": 10,
+   "path": "/guest/orders/DJ20261201114200820773",
    "uniques": 0
   },
   {
@@ -482,22 +486,22 @@
   },
   {
    "count": 10,
+   "path": "/categories/chatgpt",
+   "uniques": 0
+  },
+  {
+   "count": 10,
    "path": "/auth/login",
    "uniques": 10
   },
   {
    "count": 10,
+   "path": "/websites/6/config/basic",
+   "uniques": 0
+  },
+  {
+   "count": 10,
    "path": "/websites/7/config/basic",
-   "uniques": 0
-  },
-  {
-   "count": 10,
-   "path": "/websites/11/config/log",
-   "uniques": 0
-  },
-  {
-   "count": 10,
-   "path": "/go/bot-qq",
    "uniques": 0
   }
  ],
@@ -533,7 +537,7 @@
    "uniques": 70
   },
   {
-   "count": 30,
+   "count": 60,
    "referrer": "aut.xcoco.cc",
    "uniques": 0
   },
@@ -550,8 +554,8 @@
  ],
  "source": "cloudflare-rum",
  "total_uniques_sum_daily": 910,
- "total_views": 1590,
- "updated": "2026-12-17T07:13:19Z",
+ "total_views": 1620,
+ "updated": "2026-12-18T06:31:17Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -634,7 +638,7 @@
    "uniques": 20
   },
   "2026-12-17": {
-   "count": 10,
+   "count": 40,
    "uniques": 10
   }
  }
