@@ -1,9 +1,9 @@
 {
  "countries": [
   {
-   "count": 950,
+   "count": 960,
    "country": "US",
-   "uniques": 490
+   "uniques": 500
   },
   {
    "count": 710,
@@ -21,7 +21,7 @@
    "uniques": 0
   }
  ],
- "days_tracked": 25,
+ "days_tracked": 26,
  "devices": [
   {
    "count": 1420,
@@ -29,9 +29,9 @@
    "uniques": 710
   },
   {
-   "count": 270,
+   "count": 280,
    "device": "desktop",
-   "uniques": 240
+   "uniques": 250
   },
   {
    "count": 20,
@@ -281,6 +281,10 @@
    "2026-12-18": {
     "count": 20,
     "uniques": 20
+   },
+   "2026-12-23": {
+    "count": 10,
+    "uniques": 10
    }
   },
   "xxx.xcoco.cc": {
@@ -368,9 +372,9 @@
  },
  "hosts": [
   {
-   "count": 590,
+   "count": 600,
    "host": "xcoco.cc",
-   "uniques": 340
+   "uniques": 350
   },
   {
    "count": 500,
@@ -428,12 +432,12 @@
    "uniques": 10
   }
  ],
- "last_day": "2026-12-21",
+ "last_day": "2026-12-23",
  "paths": [
   {
-   "count": 950,
+   "count": 960,
    "path": "/",
-   "uniques": 720
+   "uniques": 730
   },
   {
    "count": 90,
@@ -583,9 +587,9 @@
  ],
  "referrers": [
   {
-   "count": 690,
+   "count": 700,
    "referrer": "(直接访问)",
-   "uniques": 690
+   "uniques": 700
   },
   {
    "count": 450,
@@ -629,9 +633,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 1060,
- "total_views": 1740,
- "updated": "2026-12-23T07:12:03Z",
+ "total_uniques_sum_daily": 1070,
+ "total_views": 1750,
+ "updated": "2026-12-24T07:22:55Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -730,6 +734,10 @@
    "uniques": 30
   },
   "2026-12-21": {
+   "count": 10,
+   "uniques": 10
+  },
+  "2026-12-23": {
    "count": 10,
    "uniques": 10
   }
