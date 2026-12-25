@@ -1,14 +1,14 @@
 {
  "countries": [
   {
-   "count": 960,
+   "count": 1020,
    "country": "US",
-   "uniques": 500
+   "uniques": 530
   },
   {
-   "count": 710,
+   "count": 720,
    "country": "CN",
-   "uniques": 440
+   "uniques": 450
   },
   {
    "count": 40,
@@ -21,17 +21,17 @@
    "uniques": 0
   }
  ],
- "days_tracked": 26,
+ "days_tracked": 28,
  "devices": [
   {
-   "count": 1420,
+   "count": 1460,
    "device": "mobile",
-   "uniques": 710
+   "uniques": 720
   },
   {
-   "count": 280,
+   "count": 310,
    "device": "desktop",
-   "uniques": 250
+   "uniques": 280
   },
   {
    "count": 20,
@@ -69,6 +69,10 @@
     "uniques": 10
    },
    "2026-12-15": {
+    "count": 10,
+    "uniques": 10
+   },
+   "2026-12-24": {
     "count": 10,
     "uniques": 10
    }
@@ -110,6 +114,10 @@
    },
    "2026-12-18": {
     "count": 30,
+    "uniques": 0
+   },
+   "2026-12-25": {
+    "count": 10,
     "uniques": 0
    }
   },
@@ -182,6 +190,10 @@
    },
    "2026-12-21": {
     "count": 10,
+    "uniques": 10
+   },
+   "2026-12-24": {
+    "count": 20,
     "uniques": 10
    }
   },
@@ -285,6 +297,10 @@
    "2026-12-23": {
     "count": 10,
     "uniques": 10
+   },
+   "2026-12-25": {
+    "count": 20,
+    "uniques": 10
    }
   },
   "xxx.xcoco.cc": {
@@ -311,6 +327,10 @@
     "uniques": 10
    },
    "2026-12-18": {
+    "count": 10,
+    "uniques": 10
+   },
+   "2026-12-25": {
     "count": 10,
     "uniques": 10
    }
@@ -372,14 +392,14 @@
  },
  "hosts": [
   {
-   "count": 600,
+   "count": 620,
    "host": "xcoco.cc",
-   "uniques": 350
+   "uniques": 360
   },
   {
-   "count": 500,
+   "count": 520,
    "host": "km.xcoco.cc",
-   "uniques": 320
+   "uniques": 330
   },
   {
    "count": 170,
@@ -392,7 +412,7 @@
    "uniques": 60
   },
   {
-   "count": 110,
+   "count": 120,
    "host": "aut.xcoco.cc",
    "uniques": 20
   },
@@ -402,9 +422,14 @@
    "uniques": 80
   },
   {
-   "count": 30,
+   "count": 40,
    "host": "xy.xcoco.cc",
-   "uniques": 20
+   "uniques": 30
+  },
+  {
+   "count": 30,
+   "host": "a2a.xcoco.cc",
+   "uniques": 30
   },
   {
    "count": 20,
@@ -414,11 +439,6 @@
   {
    "count": 20,
    "host": "rab.xcoco.cc",
-   "uniques": 20
-  },
-  {
-   "count": 20,
-   "host": "a2a.xcoco.cc",
    "uniques": 20
   },
   {
@@ -432,27 +452,27 @@
    "uniques": 10
   }
  ],
- "last_day": "2026-12-23",
+ "last_day": "2026-12-25",
  "paths": [
   {
-   "count": 960,
+   "count": 1000,
    "path": "/",
-   "uniques": 730
+   "uniques": 760
   },
   {
-   "count": 90,
+   "count": 100,
    "path": "/admin/",
    "uniques": 30
+  },
+  {
+   "count": 70,
+   "path": "/rich100x/",
+   "uniques": 70
   },
   {
    "count": 60,
    "path": "/stats/",
    "uniques": 10
-  },
-  {
-   "count": 60,
-   "path": "/rich100x/",
-   "uniques": 60
   },
   {
    "count": 40,
@@ -491,7 +511,7 @@
   },
   {
    "count": 20,
-   "path": "/websites",
+   "path": "/admin/lyear_main.html",
    "uniques": 0
   },
   {
@@ -501,12 +521,17 @@
   },
   {
    "count": 20,
-   "path": "/system-settings/site/system-info",
+   "path": "/websites",
    "uniques": 0
   },
   {
    "count": 20,
    "path": "/system-settings/billing/model-pricing",
+   "uniques": 0
+  },
+  {
+   "count": 20,
+   "path": "/system-settings/site/system-info",
    "uniques": 0
   },
   {
@@ -566,6 +591,11 @@
   },
   {
    "count": 10,
+   "path": "/shop/",
+   "uniques": 0
+  },
+  {
+   "count": 10,
    "path": "/categories/chatgpt",
    "uniques": 0
   },
@@ -573,31 +603,21 @@
    "count": 10,
    "path": "/auth/login",
    "uniques": 10
-  },
-  {
-   "count": 10,
-   "path": "/websites/6/config/basic",
-   "uniques": 0
-  },
-  {
-   "count": 10,
-   "path": "/websites/7/config/basic",
-   "uniques": 0
   }
  ],
  "referrers": [
   {
-   "count": 700,
+   "count": 730,
    "referrer": "(直接访问)",
-   "uniques": 700
+   "uniques": 730
   },
   {
-   "count": 450,
+   "count": 470,
    "referrer": "xcoco.cc",
-   "uniques": 200
+   "uniques": 210
   },
   {
-   "count": 180,
+   "count": 190,
    "referrer": "km.xcoco.cc",
    "uniques": 0
   },
@@ -607,13 +627,13 @@
    "uniques": 0
   },
   {
-   "count": 90,
-   "referrer": "1p.xcoco.cc",
+   "count": 100,
+   "referrer": "aut.xcoco.cc",
    "uniques": 0
   },
   {
    "count": 90,
-   "referrer": "aut.xcoco.cc",
+   "referrer": "1p.xcoco.cc",
    "uniques": 0
   },
   {
@@ -633,9 +653,9 @@
   }
  ],
  "source": "cloudflare-rum",
- "total_uniques_sum_daily": 1070,
- "total_views": 1750,
- "updated": "2026-12-24T07:22:55Z",
+ "total_uniques_sum_daily": 1110,
+ "total_views": 1820,
+ "updated": "2026-12-25T07:38:22Z",
  "views": {
   "2026-11-26": {
    "count": 210,
@@ -740,6 +760,14 @@
   "2026-12-23": {
    "count": 10,
    "uniques": 10
+  },
+  "2026-12-24": {
+   "count": 30,
+   "uniques": 20
+  },
+  "2026-12-25": {
+   "count": 40,
+   "uniques": 20
   }
  }
 }
